@@ -1,6 +1,6 @@
 # Fieldweather
 
-Fieldweather is a responsive city weather dashboard for the μLearn Weather App Challenge (`#cl-web-weather`). Search by city, choose a location from the matches, and view current conditions and a forecast in Celsius or Fahrenheit. The app was built with Codex assistance.
+Fieldweather is a responsive city weather dashboard for the μLearn Weather App Challenge (`#cl-web-weather`). Search by city, choose a location from the matches, and view current conditions and a forecast in Celsius or Fahrenheit.
 
 [Hosted app](https://mulearn-fieldweather.onrender.com/) · [GitHub repository](https://github.com/UmarAlMukhtar/mulearn-fieldweather)
 
