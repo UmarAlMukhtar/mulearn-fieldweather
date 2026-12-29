@@ -2,6 +2,10 @@
 
 Fieldweather is a responsive city weather dashboard for the μLearn Weather App Challenge (`#cl-web-weather`). Search by city, choose a location from the matches, and view current conditions and a forecast in Celsius or Fahrenheit. The app was built with Codex assistance.
 
+[Hosted app](https://mulearn-fieldweather.onrender.com/) · [GitHub repository](https://github.com/UmarAlMukhtar/mulearn-fieldweather)
+
+The free Render service may take a moment to start after inactivity.
+
 ## Run locally
 
 Use Python 3. The server uses the standard library, and the dashboard runs in a browser with plain HTML, CSS, and JavaScript.
@@ -48,6 +52,6 @@ Seven Python tests passed with mocked upstream responses. Python compilation and
 
 In Brave, the example preview fit 320, 768, 1024, and 1440 px widths without horizontal overflow. The logo loaded, Tab navigation reached the unit controls, and switching units changed 30 °C to 86 °F and 12 km/h to 8 mph. The run recorded no console messages.
 
-On December 29, 2026, the OpenWeather account page showed the new key as active, but the first live geocoding request returned HTTP 401. The key page indicated that new keys may take up to two hours to activate. Live city search and forecast verification are pending.
+On December 29, 2026, the new OpenWeather key initially returned HTTP 401 while activation was pending. Later that day, the hosted app returned five matches for Kochi, live current conditions for Kochi, Kerala, and 40 three-hour forecast intervals in both metric and imperial units. The live browser check also verified the unit toggle and the forecast layout at desktop and 320 px widths.
 
 The challenge requests a hosted app link and a public GitHub repository link in Discord's `#task-dropbox` with `#cl-web-weather`. The challenge offers 100 Karma.
