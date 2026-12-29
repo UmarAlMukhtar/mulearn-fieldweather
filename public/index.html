@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Search a city to see current conditions and a five-day weather outlook.">
+  <meta name="theme-color" content="#f6f3ea">
+  <title>Fieldweather — City forecasts</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="masthead frame">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">✳</span> Fieldweather</div>
+    <fieldset class="units" aria-label="Temperature and wind units">
+      <label><input type="radio" name="units" value="metric" checked> <span>°C</span></label>
+      <label><input type="radio" name="units" value="imperial"> <span>°F</span></label>
+    </fieldset>
+  </header>
+  <main class="frame">
+    <section class="finder" aria-labelledby="page-title">
+      <h1 id="page-title">City forecasts</h1>
+      <form id="search">
+        <label for="query">City name</label>
+        <div class="search-line">
+          <input id="query" name="q" type="search" placeholder="e.g. Kochi, IN" maxlength="100" required autocomplete="off" disabled>
+          <button id="search-button" type="submit" disabled>Search</button>
+        </div>
+      </form>
+      <ul id="results" class="results" aria-label="Matching locations" hidden></ul>
+      <div id="recents" class="recents" hidden><span>Recent</span><ul id="recent-list"></ul></div>
+    </section>
+    <p id="status" class="status" role="status">Checking live weather availability…</p>
+    <button type="button" id="retry" class="quiet" hidden>Check again</button>
+    <button type="button" id="example" class="quiet" hidden>Explore example</button>
+    <noscript><p>Turn on JavaScript to search for a forecast.</p></noscript>
+    <aside id="example-notice" class="example-notice" hidden>Example data — not live weather</aside>
+    <article id="conditions" aria-labelledby="location" hidden>
+      <header class="location-line">
+        <div><p class="eyebrow">Current conditions</p><h2 id="location" tabindex="-1"></h2></div>
+        <div class="observation"><time id="observed"></time><span>Local observation time</span></div>
+      </header>
+      <div class="current">
+        <div class="reading">
+          <div id="weather-icon" class="weather-icon" aria-hidden="true"></div>
+          <div id="temperature" class="temperature"></div>
+          <div><p id="description" class="condition-name"></p><p id="feels" class="muted"></p></div>
+        </div>
+        <dl id="metrics" class="metrics"></dl>
+      </div>
+      <section class="outlook" aria-labelledby="hourly-title">
+        <div class="section-line"><h3 id="hourly-title">Next 24 hours</h3><p>Three-hour forecasts · city time</p></div>
+        <ol id="hourly" class="hourly"></ol>
+      </section>
+      <section class="outlook" aria-labelledby="daily-title">
+        <div class="section-line"><h3 id="daily-title">Daily outlook</h3><p>Ranges from the available forecast intervals</p></div>
+        <ul id="daily" class="daily"></ul>
+      </section>
+      <p id="updated" class="updated"></p>
+    </article>
+  </main>
+  <footer class="frame footer">
+    <span>Fieldweather</span>
+    <a class="provider" href="https://openweathermap.org/">
+      <img src="https://home.openweathermap.org/assets/logo_white-12c4f864cc825cfead13b43f6fdae14172bb7848529cb9f48374b9ebb0e9f061.png" width="104" height="24" alt="OpenWeather" referrerpolicy="no-referrer">
+      <span>Weather data provided by OpenWeather</span>
+    </a>
+  </footer>
+</body>
+</html>

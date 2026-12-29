@@ -1,0 +1,327 @@
+{
+  "current": {
+    "dt": 1798437600,
+    "timezone": 19800,
+    "main": {
+      "temp": 30,
+      "feels_like": 33,
+      "temp_min": 28,
+      "temp_max": 31,
+      "humidity": 72,
+      "pressure": 1012
+    },
+    "weather": [
+      {
+        "description": "partly cloudy",
+        "icon": "02d"
+      }
+    ],
+    "wind": {
+      "speed": 3.4
+    },
+    "clouds": {
+      "all": 45
+    },
+    "sys": {
+      "sunrise": 1798420080,
+      "sunset": 1798461480
+    }
+  },
+  "forecast": {
+    "city": {
+      "timezone": 19800
+    },
+    "list": [
+      {
+        "dt": 1798448400,
+        "main": {
+          "temp": 29
+        },
+        "weather": [
+          {
+            "description": "scattered clouds",
+            "icon": "03d"
+          }
+        ]
+      },
+      {
+        "dt": 1798459200,
+        "main": {
+          "temp": 31
+        },
+        "weather": [
+          {
+            "description": "partly cloudy",
+            "icon": "02d"
+          }
+        ]
+      },
+      {
+        "dt": 1798470000,
+        "main": {
+          "temp": 30
+        },
+        "weather": [
+          {
+            "description": "light rain",
+            "icon": "10d"
+          }
+        ]
+      },
+      {
+        "dt": 1798480800,
+        "main": {
+          "temp": 28
+        },
+        "weather": [
+          {
+            "description": "partly cloudy",
+            "icon": "02n"
+          }
+        ]
+      },
+      {
+        "dt": 1798491600,
+        "main": {
+          "temp": 26
+        },
+        "weather": [
+          {
+            "description": "clear sky",
+            "icon": "01n"
+          }
+        ]
+      },
+      {
+        "dt": 1798502400,
+        "main": {
+          "temp": 25
+        },
+        "weather": [
+          {
+            "description": "clear sky",
+            "icon": "01n"
+          }
+        ]
+      },
+      {
+        "dt": 1798513200,
+        "main": {
+          "temp": 25
+        },
+        "weather": [
+          {
+            "description": "clear sky",
+            "icon": "01n"
+          }
+        ]
+      },
+      {
+        "dt": 1798524000,
+        "main": {
+          "temp": 27
+        },
+        "weather": [
+          {
+            "description": "clear sky",
+            "icon": "01d"
+          }
+        ]
+      },
+      {
+        "dt": 1798534800,
+        "main": {
+          "temp": 28
+        },
+        "weather": [
+          {
+            "description": "scattered clouds",
+            "icon": "03d"
+          }
+        ]
+      },
+      {
+        "dt": 1798545600,
+        "main": {
+          "temp": 30
+        },
+        "weather": [
+          {
+            "description": "partly cloudy",
+            "icon": "02d"
+          }
+        ]
+      },
+      {
+        "dt": 1798556400,
+        "main": {
+          "temp": 29
+        },
+        "weather": [
+          {
+            "description": "light rain",
+            "icon": "10d"
+          }
+        ]
+      },
+      {
+        "dt": 1798567200,
+        "main": {
+          "temp": 27
+        },
+        "weather": [
+          {
+            "description": "partly cloudy",
+            "icon": "02n"
+          }
+        ]
+      },
+      {
+        "dt": 1798578000,
+        "main": {
+          "temp": 25
+        },
+        "weather": [
+          {
+            "description": "clear sky",
+            "icon": "01n"
+          }
+        ]
+      },
+      {
+        "dt": 1798588800,
+        "main": {
+          "temp": 24
+        },
+        "weather": [
+          {
+            "description": "clear sky",
+            "icon": "01n"
+          }
+        ]
+      },
+      {
+        "dt": 1798599600,
+        "main": {
+          "temp": 24
+        },
+        "weather": [
+          {
+            "description": "clear sky",
+            "icon": "01n"
+          }
+        ]
+      },
+      {
+        "dt": 1798610400,
+        "main": {
+          "temp": 26
+        },
+        "weather": [
+          {
+            "description": "clear sky",
+            "icon": "01d"
+          }
+        ]
+      },
+      {
+        "dt": 1798621200,
+        "main": {
+          "temp": 30
+        },
+        "weather": [
+          {
+            "description": "scattered clouds",
+            "icon": "03d"
+          }
+        ]
+      },
+      {
+        "dt": 1798632000,
+        "main": {
+          "temp": 32
+        },
+        "weather": [
+          {
+            "description": "partly cloudy",
+            "icon": "02d"
+          }
+        ]
+      },
+      {
+        "dt": 1798642800,
+        "main": {
+          "temp": 31
+        },
+        "weather": [
+          {
+            "description": "light rain",
+            "icon": "10d"
+          }
+        ]
+      },
+      {
+        "dt": 1798653600,
+        "main": {
+          "temp": 29
+        },
+        "weather": [
+          {
+            "description": "partly cloudy",
+            "icon": "02n"
+          }
+        ]
+      },
+      {
+        "dt": 1798664400,
+        "main": {
+          "temp": 27
+        },
+        "weather": [
+          {
+            "description": "clear sky",
+            "icon": "01n"
+          }
+        ]
+      },
+      {
+        "dt": 1798675200,
+        "main": {
+          "temp": 26
+        },
+        "weather": [
+          {
+            "description": "clear sky",
+            "icon": "01n"
+          }
+        ]
+      },
+      {
+        "dt": 1798686000,
+        "main": {
+          "temp": 26
+        },
+        "weather": [
+          {
+            "description": "clear sky",
+            "icon": "01n"
+          }
+        ]
+      },
+      {
+        "dt": 1798696800,
+        "main": {
+          "temp": 28
+        },
+        "weather": [
+          {
+            "description": "clear sky",
+            "icon": "01d"
+          }
+        ]
+      }
+    ]
+  },
+  "fetchedAt": "2026-12-28T06:00:00Z",
+  "cached": false
+}
